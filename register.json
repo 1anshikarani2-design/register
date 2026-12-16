@@ -5,6 +5,10 @@
     "kubecell": {
       "repo": "https://github.com/taosher/KubeCell",
       "target": "kubecell.pages.dev"
+    },
+    "fflivemic": {
+      "repo": "https://github.com/1anshikarani2-design/-ff-live-mic",
+      "target": "1anshikarani2-design.github.io/ff-live-mic-website-"
     }
   },
   "openrepos.sh": {},
